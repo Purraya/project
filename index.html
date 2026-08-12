@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>StreamFlix - Movie & TV Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-layout">
+
+<aside class="sidebar">
+<h1 class="brand-logo">StreamFlix</h1>
+
+<ul class="nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#" class="active">Browse</a></li>
+<li><a href="#">Trending</a></li>
+<li><a href="#">Saved</a></li>
+<li><a href="#">Playlist</a></li>
+</ul>
+
+<div class="sidebar-bottom">
+<a href="#">Settings</a>
+<a href="#">My profile</a>
+</div>
+</aside>
+
+<main class="main-content">
+
+<div class="top-bar">
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search shows (e.g. Friends)">
+<button type="button" id="searchBtn" class="search-btn">Search</button>
+</div>
+
+<div class="user-age-box">
+<label for="userAge">Your Age:</label>
+<input type="number" id="userAge" placeholder="18" min="1" max="100">
+</div>
+</div>
+
+<div class="hero-banner" id="heroBanner">
+<div class="hero-info">
+<h1 id="heroTitle">STRANGER THINGS</h1>
+<p id="heroDesc">A group of young friends in 1980s Indiana uncover supernatural mysteries and secret government experiments.</p>
+
+<div class="rating-box" id="heroRating">
+⭐⭐⭐⭐⭐ <span>4.9/5 stars rating</span>
+</div>
+
+<div class="hero-buttons">
+<button type="button" class="btn-play">PLAY NOW</button>
+<button type="button" class="btn-trailer">TRAILER</button>
+<button type="button" id="likeBtn" class="btn-like">❤️ Like Show</button>
+</div>
+
+<div id="ageOutput" class="age-status"></div>
+<p id="likeOutput" class="like-status">Total Likes: 0</p>
+</div>
+</div>
+
+<div class="promo-box">
+<h3>🎟️ Have a VIP Promo Code?</h3>
+<div class="promo-inputs">
+<input type="text" id="promoCode" placeholder="Enter code (e.g. STREAM50)">
+<button type="button" id="applyPromoBtn" class="promo-btn">Apply Code</button>
+</div>
+<p id="promoOutput" class="promo-result"></p>
+</div>
+
+<section class="shows-section">
+
+<div class="season-tabs">
+<span class="tab active">Season 1</span>
+<span class="tab">Season 2</span>
+<span class="tab">Season 3</span>
+</div>
+
+<div class="cards-row">
+
+<div class="show-card" id="card1">
+<img src="stranger-things.jpg" alt="Stranger Things">
+<h4>Stranger Things</h4>
+<p>Sci-Fi • Horror</p>
+</div>
+
+<div class="show-card" id="card2">
+<img src="friends.jpg" alt="Friends">
+<h4>Friends</h4>
+<p>Comedy • Sitcom</p>
+</div>
+
+<div class="show-card" id="card3">
+<img src="spiderman.jpg" alt="Spider-Man">
+<h4>Spider-Man</h4>
+<p>Action • Superhero</p>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
